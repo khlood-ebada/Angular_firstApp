@@ -1,0 +1,11 @@
+.line {
+  height: 0.25rem;
+  width: 5.625rem;
+  background-color: var(--dark-color);
+}
+button {
+  cursor: pointer;
+}
+button:hover {
+  background-color: var(--light-color);
+}

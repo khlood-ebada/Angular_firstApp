@@ -1,0 +1,51 @@
+<nav
+  class="navbar navbar-expand-lg back-dark fixed-top"
+  [class.p-4]="!isScroll"
+>
+  <div class="container">
+    <a class="navbar-brand text-white fs-2 fw-semibold" routerLink="home"
+      >START FRAMEWORK</a
+    >
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 pe-5">
+        <li class="nav-item py-2">
+          <a
+            class="nav-link active text-white fw-bold"
+            aria-current="page"
+            routerLink="about"
+            routerLinkActive="clicking"
+            >ABOUT</a
+          >
+        </li>
+        <li class="nav-item py-2">
+          <a
+            class="nav-link active text-white fw-bold"
+            routerLink="portfolio"
+            routerLinkActive="clicking"
+            >PORTFOLIO</a
+          >
+        </li>
+        <li class="nav-item py-2">
+          <a
+            class="nav-link active text-white fw-bold"
+            aria-current="page"
+            routerLink="contact"
+            routerLinkActive="clicking"
+            >CONTACT</a
+          >
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

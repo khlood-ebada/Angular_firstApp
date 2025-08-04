@@ -1,0 +1,9 @@
+nav {
+  transition: all 0.5s;
+}
+.clicking {
+  background-color: var(--light-color);
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.625rem;
+  width: fit-content;
+}

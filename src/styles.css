@@ -1,1 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0 auto;
+}
+:root {
+  --dark-color: #2c3e50;
+  --light-color: #1abc9c;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+ul {
+  list-style: none;
+}
+.back-dark {
+  background-color: var(--dark-color);
+}
+.back-Vdark {
+  background-color: #1a252f;
+}
+.txt-dark {
+  color: var(--dark-color);
+}
+.back-light {
+  background-color: var(--light-color);
+}
+.txt-light {
+  color: var(--light-color);
+}
+.p-105 {
+  padding-top: 5.625rem;
+}
+.h-90 {
+  height: 85vh;
+}

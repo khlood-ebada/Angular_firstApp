@@ -1,0 +1,10 @@
+.line {
+  height: 0.25rem;
+  width: 5.625rem;
+  background-color: white;
+}
+img {
+  width: 15.625rem;
+  height: 15.625rem;
+  border-radius: 50%;
+}

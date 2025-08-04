@@ -1,0 +1,6 @@
+footer ul li {
+  width: 2.1875rem;
+  height: 2.1875rem;
+  border: solid 0.0625rem white;
+  border-radius: 50%;
+}
